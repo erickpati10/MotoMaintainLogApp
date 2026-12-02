@@ -12,7 +12,7 @@ I also integrated the NHTSA API to help users find motorcycle models based on th
 
 My purpose for creating this application was to gain experience with mobile development, API integration, data storage, and reusable components while building something useful for motorcycle owners like myself.
 
-[Software Demo Video](INSERT_YOUTUBE_LINK_HERE)
+[Software Demo Video] https://youtu.be/vl5mUaf2s5Q
 
 ## Development Environment
 
